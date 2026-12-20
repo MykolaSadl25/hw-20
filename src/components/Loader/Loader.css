@@ -1,0 +1,23 @@
+
+.loader {
+  width: 48px;
+  height: 48px;
+  margin: 40px auto;
+
+  border: 5px solid #e5e7eb;
+  border-bottom-color: #2563eb;
+  border-radius: 50%;
+
+  display: block;
+  animation: rotation 0.8s linear infinite;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
